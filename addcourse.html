@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+	<meta charset = "UTF-8">
+	<meta http-equiv = "x-ua-compatible" content = "IE=edge">
+	<meta name="viewport" content="width=device-width , initial-scale=1.0">
+	<title>Add courses</title>
+	<link rel="stylesheet" href="css/stylesheet.css">
+</head>
+<body>
+	<header>
+		<h1>Add courses</h1>
+		<nav>
+			<ul>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="courses.html">My courses</a></li>
+				<li><a href="addcourse.html">Add courses</a></li>
+				<li><a href="contact.html">Contact us</a></li>
+			</ul>
+		</nav>
+	</header>
+	<main>
+		<section>
+			<form>
+				<label>Course name</label>
+				<input type="text" id="Coursename" placeholder="IT" required>
+				<br>
+				<label>Instructor</label>
+				<input type="text" id="Instructor" placeholder="Eng.Aya" required>
+				<br>
+				<label>Credit hours</label>
+				<input type="number" id="Credithours" placeholder="3" min="0" max="3" required>
+				<br>
+				<label>Notes</label>
+				<!--<input type="text" id="Notes" placeholder="Learning internet technology">-->
+				<textarea id="Notes" placeholder="Learning internet technology"></textarea> 
+				<br>
+				<button type="submit">Add course</button>
+				<br>
+				<button type="reset">Clear form</button>
+			</form>
+		</section>
+	</main>
+	<footer>
+		<p>©personal course organizer by Malak</p>
+	</footer>
+</body>
+</html>
